@@ -15,7 +15,64 @@
             <li><a href="contact.html" title="Contact us">Contact</a></li>
         </ul>
     </nav>
-    <main></main>
+    <main>
+        <section>
+            <img src="assets/img/map.jpg" alt="Restaurant EK shown from above">
+            <section>
+                <address>
+                    <div>
+                        <p>Guldbergsgade 29N</p>
+                        <p>2200 Copenhagen</p>
+                    </div>
+                    <p>Phone no.: <a href="tel: 20 82 53 70" title="Call us on the phone">20 82 53 70</a></p>
+                    <p>E-mail: <a href="mailto:info@restaurantek.dk" title="Send us a mail">info@restaurantek.dk</a></p>
+                </address>
+                <form>
+                    <fieldset>
+                        <legend>Contact form</legend>
+                        <div>
+                            <label for="txtFullName">Full name</label>
+                            <input type="text" id="txtFullName" required>
+                        </div>
+                        <div>
+                            <label for="txtPhoneNumber">Phone no.</label>
+                            <input type="tel" id="txtPhoneNumber" pattern="\d{8}" required>
+                        </div>
+                        <div>
+                            <label for="txtEmail">E-mail</label>
+                            <input type="email" id="txtEmail" required>
+                        </div>
+                        <div>
+                            <label for="txtPers">Persons</label>
+                            <select name="txtPers" id="txtPers">
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6">6</option>
+                                <option value="7">7</option>
+                                <option value="8">8</option>
+                                <option value="9">9</option>
+                                <option value="10">10</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="txtDateAndTime">Date and time</label>
+                            <!-- vi skal lære at bruge specifikke tids stamps, det lære vi nok senere og så kan vi smide det ind i denne form -->
+                        </div>
+                        <div>
+                            <label for="txtFurtherInfo">Further information</label>
+                            <textarea id="txtFurtherInfo" maxlength="250" required></textarea>
+                        </div>
+                        <div>
+                            <input type="submit" value="Send">
+                        </div>
+                    </fieldset>
+                </form>
+            </section>
+        </section>
+    </main>
     <footer><p>&copy; 2021-2025 EK Development</p></footer>
 </body>
 </html>
