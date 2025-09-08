@@ -1,3 +1,13 @@
 :root{
+    --mainBgCol: #ffffff;
+    --infoBgCol: #d3d3d3;
+    --mainTextCol: #000000;
+
+    --mainColLight:#f8edca;
+    --mainColDark:#e8d285;
+
+    --callToActionRed: #fe4c61;
+    --callToActionBlue: #0038a8;
+
     --fontFamily: Arial, Helvetica, sans-serif;
 }
